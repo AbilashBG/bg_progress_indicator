@@ -1,6 +1,6 @@
 name: bg_progress_indicator
 description: A fully customizable circular progress indicator for Flutter with gradient, range colors, dynamic updates, and more.
-version: 0.0.1
+version: 0.0.2
 homepage: "https://github.com/AbilashBG/bg_progress_indicator"
 repository: "https://github.com/AbilashBG/bg_progress_indicator"
 documentation: "https://github.com/AbilashBG/bg_progress_indicator#readme"
