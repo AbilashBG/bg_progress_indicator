@@ -4,6 +4,7 @@ version: 0.0.1
 homepage: "https://github.com/AbilashBG/bg_progress_indicator"
 repository: "https://github.com/AbilashBG/bg_progress_indicator"
 documentation: "https://github.com/AbilashBG/bg_progress_indicator#readme"
+license: MIT
 
 environment:
   sdk: ">=3.0.0 <4.0.0"
